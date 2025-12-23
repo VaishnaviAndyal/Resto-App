@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "337987227046",
+    "project_id": "resto-app-e432a",
+    "storage_bucket": "resto-app-e432a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:337987227046:android:a59f9b8abbc6fa1f615367",
+        "android_client_info": {
+          "package_name": "com.example.restoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBa4z6cNwjd2rWIUVTO71sraHHg5zn4VeM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

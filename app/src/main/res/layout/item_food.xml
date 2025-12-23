@@ -1,0 +1,73 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_margin="8dp"
+    android:background="@drawable/food_card_bg"
+    android:elevation="4dp"
+    android:padding="8dp"
+    android:layout_weight="1">
+
+
+    <!-- Food Image -->
+        <ImageView
+            android:id="@+id/food_image"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/food1"
+            android:layout_gravity="center" />
+        <!-- Food Name -->
+        <TextView
+            android:id="@+id/food_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Food Name"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:layout_marginTop="6dp"
+            android:gravity="center" />
+
+        <!-- Food Description -->
+        <TextView
+            android:id="@+id/food_desc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="North Indian"
+            android:textSize="12sp"
+            android:layout_marginTop="4dp"
+            android:gravity="center" />
+
+        <!-- Discount and Delivery Time -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:id="@+id/food_rate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="₹599"
+                android:textColor="@android:color/holo_green_dark"
+                android:textStyle="bold"
+                android:textSize="12sp" />
+
+            <ImageView
+                android:layout_marginLeft="5dp"
+                android:layout_width="14dp"
+                android:src="@drawable/timer"
+                android:layout_height="14dp"/>
+            <TextView
+                android:id="@+id/food_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" | 30-35 min"
+                android:textSize="12sp"
+                android:textColor="@android:color/darker_gray"
+                android:layout_marginStart="4dp" />
+        </LinearLayout>
+</LinearLayout>

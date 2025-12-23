@@ -1,0 +1,44 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    tools:context=".SearchFragment">
+
+    <!-- Search Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:background="@drawable/header_background"
+        android:gravity="center">
+
+        <AutoCompleteTextView
+            android:id="@+id/search_input"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:hint="Search for Anything....."
+            android:padding="4dp"
+            android:background="@drawable/req_backgorund"
+            android:textColor="#000"
+            android:textColorHint="#80869A"
+            android:completionThreshold="1"/>
+
+        <ImageView
+            android:id="@+id/search_icon"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_search"
+            android:layout_marginLeft="-30dp"/>
+    </LinearLayout>
+
+    <!-- RecyclerView for Food Items -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:padding="8dp"/>
+</LinearLayout>
